@@ -23,6 +23,6 @@
 
 <sub>ᚦ &nbsp; ✠ &nbsp; ᛟ &nbsp; ✠ &nbsp; ᚦ</sub>
 
-<i>"From code, order is born. From chaos, architecture."</i>
+<i>« Du code naît l'ordre. Du chaos, l'architecture. »</i>
 
 </div>
