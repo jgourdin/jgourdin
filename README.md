@@ -20,8 +20,6 @@
 <img height="170" src="https://github-readme-stats-jgourdins-projects.vercel.app/api?username=jgourdin&show_icons=true&theme=radical&hide_border=true&border_radius=10" alt="Stats de J0J0" />
 <img height="170" src="https://streak-stats.demolab.com?user=jgourdin&theme=radical&hide_border=true&border_radius=10" alt="Streak de J0J0" />
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=jgourdin&bg_color=141321&color=fe428e&line=a9fef7&point=f8d847&area=true&area_color=fe428e&hide_border=true&radius=10" alt="Graphe d'activité" />
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jgourdin/jgourdin/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jgourdin/jgourdin/output/github-snake.svg" />
