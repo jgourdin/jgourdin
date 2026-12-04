@@ -4,7 +4,7 @@
 
 <sub>ᚦ &nbsp; ✠ &nbsp; ᛟ &nbsp; ✠ &nbsp; ᚦ</sub>
 
-<img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&weight=500&size=21&duration=4200&pause=2500&color=8A7F72&center=true&vCenter=true&multiline=true&repeat=true&width=640&height=110&lines=His+name+spreads+through+the+copper+wires.;A+frenzy+of+fingers+the+eyes+can+barely+follow.;Carving+forgotten+runes+into+the+chaos." alt="His name spreads through the copper wires. A frenzy of fingers the eyes can barely follow. Carving forgotten runes into the chaos." />
+<img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&weight=500&size=21&duration=4200&pause=2500&color=8A7F72&center=true&vCenter=true&multiline=true&repeat=true&width=640&height=110&lines=Son+nom+se+r%C3%A9pand+dans+les+c%C3%A2bles+de+cuivre.;La+fr%C3%A9n%C3%A9sie+des+doigts+que+les+yeux+peinent+%C3%A0+suivre.;Gravant+dans+le+chaos+des+runes+oubli%C3%A9es." alt="Son nom se répand dans les câbles de cuivre. La frénésie des doigts que les yeux peinent à suivre. Gravant dans le chaos des runes oubliées." />
 
 <a href="https://gourdin.io"><img src="https://img.shields.io/badge/gourdin.io-0d0d0d?style=for-the-badge&logo=googlechrome&logoColor=9B1B30" alt="gourdin.io" /></a>
 <img src="https://img.shields.io/badge/Paris-0d0d0d?style=for-the-badge&logo=googlemaps&logoColor=9B1B30" alt="Paris" />
